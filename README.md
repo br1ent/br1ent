@@ -25,6 +25,6 @@
 
 ### 📊 我的GitHub数据
 
-[![你的GitHub统计](https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=default)]()
+[![你的GitHub统计](https://github-readme-stats.vercel.app/api?username=br1ent&show_icons=true&theme=default)]()
 
-[![最常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact)]()
+[![最常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=br1ent&layout=compact)]()

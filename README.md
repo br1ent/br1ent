@@ -1,16 +1,30 @@
-## Hi there 👋
+## 👋 Hi, I'm [brent]
 
-<!--
-**br1ent/br1ent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 [广州商学院] · [软件工程] · [大三]
+📍 [广州市黄埔区]
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 关于我
+
+- 🔭 目前正在学习： **[Python]** , **[Langraph]** 和 **[Godot]**
+- 🏆 近期荣誉： 全国大学生英语竞赛D类国家级三等奖
+- 📫 联系我： [xbrent8@163.com]
+
+---
+
+### 🛠 技术栈
+
+| 类别 | 技能 |
+|------|------|
+| 编程语言 | Python · Java |
+| 数据/框架 | Django · vue3 · Spring Boot |
+| 工具 | Git · Docker · Linux |
+
+---
+
+### 📊 我的GitHub数据
+
+[![你的GitHub统计](https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=default)]()
+
+[![最常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact)]()

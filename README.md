@@ -20,11 +20,3 @@
 | 编程语言 | Python · Java |
 | 数据/框架 | Django · vue3 · Spring Boot |
 | 工具 | Git · Docker · Linux |
-
----
-
-### 📊 我的GitHub数据
-
-[![你的GitHub统计](https://github-readme-stats.vercel.app/api?username=br1ent&show_icons=true&theme=default)]()
-
-[![最常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=br1ent&layout=compact)]()
